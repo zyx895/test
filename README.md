@@ -31,7 +31,7 @@
 | 文件 | 大小 | 用途 |
 | --- | --- | --- |
 | `github.png` | 约 5.4 KB | **图片能力探测样本**。`probe_url` 指向 `https://raw.githubusercontent.com/zyx895/test/main/github.png`，要求为真实 PNG 图片（`image/png`），供镜像图片能力探测使用。 |
-| `README.md` | — | **双重用途**：① **下载能力探测样本**，`probe_download_url` 指向 `https://github.com/zyx895/test/raw/main/README.md`（要求非 `text/html`，即放行）；② **本项目的帮助 / 说明文档**，由维护者维护。 |
+| `README.md` | — |  **下载能力探测样本**，`probe_download_url` 指向 `https://github.com/zyx895/test/raw/main/README.md`（要求非 `text/html`，即放行）。 |
 | `github.zip` | 约 5.4 KB | 备用测试样本（可选，当前未接入探测）。 |
 
 ---
